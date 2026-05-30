@@ -13,6 +13,11 @@ cells.forEach(cell => {
         currentPlayer = currentPlayer === "X" ? "O" : "X";
     });
 });
+const themeBtn = document.getElementById("themeBtn");
+
+themeBtn.addEventListener("click", () => {
+    document.body.classList.toggle("dark");
+});
 
 restart.addEventListener("click", () => {
     cells.forEach(cell => cell.textContent = "");
